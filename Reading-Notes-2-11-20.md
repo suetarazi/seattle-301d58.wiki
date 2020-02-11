@@ -24,4 +24,11 @@
 - Can handle events
 
 # https://www.codefellows.org/blog/6-reasons-for-pair-programming/
+Why Two Heads Are Better Than One:
+1. Greater efficiency - Actually get more accomplished
+1. Engaged collaboration - Two brains vs one brain
+1. Learning from fellow students - Learn new things or a new way to go about something
+1. Social skills - Learn to engage with others
+1. Job interview readiness - improved ability to talk through your workflow
+1. Work environment readiness - pair programming is used widely in the industry
 
