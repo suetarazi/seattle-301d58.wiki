@@ -1,0 +1,29 @@
+Put jQuery tag just above <script> app.js </script>
+
+document.getElementByID('table'); becomes $('#table')
+
+ex: 
+$('div') - selects all the divs on a page
+to select the first div only, can say either: $('div:first-child') or $('div')[0]
+
+$('.small') - returns an array of elements with a class of small
+$('#big') - returns element with the id of big
+$('div p') - returns an array of all p elements that are under div tags
+
+$('a[href="http://google.com"]') - selects anchor tags with href that link to google
+$("select[name='username']")
+
+
+data-  (data dash) 
+ex. 
+<li data-favoriteFood="cherries">Cherries</li>
+works like an id #
+
+jQuery Events;
+selector.on
+
+jQuery .ready:
+$().ready(callback);
+
+in jQuery, what is THIS?  
+it is the thing you are clicking on!!! 
