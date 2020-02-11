@@ -11,4 +11,19 @@
 
 
 # From article: https://css-tricks.com/all-about-floats/
+- Floats are akin to text-wrap used in newspaper editing. It allows the text to flow around the images on a page. 
+- 4 valid float properties: 
+1. left
+1. right
+1. none
+1. inherit (assumes the float value of the parent element)
 
+- Float's sister property is Clear.  In CSS the clear: both; command is often used, although we can use left, right and none (default). 
+- Float collapse: if a parent element contains all floats, it will collapse. 
+-- This can be fixed by clearing the float element after the floated elements in the container, but while still within the container. 
+- Alternatives to clear: float;
+-- empty <div> 
+``` <div> style = "clear: both;"></div> ```
+--- :after
+
+- Pushdown - when you try to float an element and its too wide and gets pushed down. To fix this use overflow: hidden;  
