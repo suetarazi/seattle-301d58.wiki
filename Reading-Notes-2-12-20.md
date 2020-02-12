@@ -19,3 +19,20 @@
 1. Block Helpers - #if and #each
 
 ## https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+- Flexbox uses .container for the parent element
+- it contains flex items (things in the container)
+``` 
+.container {
+   display: flex; //gives you a block format; can also say inline-flex;
+}
+```
+Features of flex:
+1. order - by default, it follows the source order
+1. flex-grow  and flex-shrink - child elements can grow or shrink to fill the parent container
+1. flex-direction - row, reverse-row, column, reverse-column
+1. flex-wrap - wraps to the next line
+1. flex-shrink - flex item can shrink if needed
+1. justify-content - start (left), end (right), center, spaces between, spaces around, space evenly
+1. align-self - note floats do not affect this!
+1. align-items
+1. align-content - applies to children
