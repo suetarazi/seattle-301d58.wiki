@@ -14,16 +14,25 @@ $('a[href="http://google.com"]') - selects anchor tags with href that link to go
 $("select[name='username']")
 
 
-data-  (data dash) 
+### data-  (data dash) 
 ex. 
 <li data-favoriteFood="cherries">Cherries</li>
 works like an id #
 
-jQuery Events;
+### jQuery Events;
 selector.on
 
-jQuery .ready:
+### jQuery .ready:
 $().ready(callback);
 
-in jQuery, what is THIS?  
+### in jQuery, what is THIS?  
 it is the thing you are clicking on!!! 
+
+### Event Delegation:
+ex. $('ul li').on('click', callback) - this will NOT work if the li's were created dynamically.  Ex: table created via DOM manipulation.  Will only work if li's hard coded in the HTML.  
+Therefore, need to use different syntax to make it work:
+$('parent').on('event', 'child', callback);
+ex: 
+$('ul').on('click', 'li', callback);   
+
+***If you need access information, must put it in a callback function!!!
