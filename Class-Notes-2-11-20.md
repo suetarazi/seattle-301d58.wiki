@@ -1,4 +1,7 @@
+#jQuery
+
 Put jQuery tag just above <script> app.js </script>
+
 
 document.getElementByID('table'); becomes $('#table')
 
@@ -36,3 +39,13 @@ ex:
 $('ul').on('click', 'li', callback);   
 
 ***If you need access information, must put it in a callback function!!!
+
+### Ajax Calls with jQuery
+- goes out and collects info from a website and returns it to you
+Ex:
+$.ajax('http://google.com')
+Ex:
+$.ajax('filepath/images', {method: "GET", dataType: "JSON"}).then(data => //wait for data to come back, then do something cool with it!
+
+
+
