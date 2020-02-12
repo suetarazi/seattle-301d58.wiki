@@ -1,8 +1,9 @@
 #jQuery
 
 Put jQuery tag just above <script> app.js </script>
+resource of clickable jQuery things: [oscarotero.com](oscarotero.com) 
 
-
+### former DOM manipulation vs the new jQuery way:
 document.getElementByID('table'); becomes $('#table')
 
 ex: 
