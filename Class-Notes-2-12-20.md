@@ -23,3 +23,9 @@ how to sort an array of objects:
 
 
 
+///////////////////////////////
+
+# Handlebars
+
+best documentation is: [https://handlebarsjs.com/installation/#usage](https://handlebarsjs.com/installation/#usage)
+- remember to include library in a script tag at the bottom and info in the head. 
