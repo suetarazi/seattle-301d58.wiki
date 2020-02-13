@@ -29,3 +29,7 @@ how to sort an array of objects:
 
 best documentation is: [https://handlebarsjs.com/installation/#usage](https://handlebarsjs.com/installation/#usage)
 - remember to include library in a script tag at the bottom and info in the head. 
+
+# Flexbox
+
+best documentation is: [Flexbox documentation](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
