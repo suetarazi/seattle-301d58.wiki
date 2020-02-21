@@ -16,3 +16,11 @@ Ex.
 - Stack Overflow - recursive functions are functions that call themselves and have no end point. They can cause stack overflow
 
 ## [https://codeburst.io/javascript-error-messages-debugging-d23f84f0ae7c](https://codeburst.io/javascript-error-messages-debugging-d23f84f0ae7c)
+- Types of Errors:
+1. Reference (ex. if you try and use a variable that hasn't been declared)
+1. Syntax
+1. Range (ex. if you try and pass something outside of a given range) 
+1. Type (ex. an incompatible var type like str vs int)
+- console.log is a good way to debug code
+- console.trace will give you the stack trace
+ 
