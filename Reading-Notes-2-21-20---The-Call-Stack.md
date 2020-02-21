@@ -1,0 +1,14 @@
+# The Call Stack
+
+## [https://developer.mozilla.org/en-US/docs/Glossary/Call_stack](https://developer.mozilla.org/en-US/docs/Glossary/Call_stack)
+- A call stack is a mechanism for an interpreter (runs your code) to keep track of its place in a script that is calling multiple functions. 
+Ex.
+1. A function is called and is then added to the stack
+1. When that function calls another function, it is added on top of the stack and run when it is reached
+1. When a function is done running, it is taken off of the stack
+1. Stack overflow means a stack has reached its space limit and is trying to take up more space that it has been allotted 
+
+## [https://medium.freecodecamp.org/understanding-the-javascript-call-stack-861e41ae61d4](https://medium.freecodecamp.org/understanding-the-javascript-call-stack-861e41ae61d4)
+
+
+## [https://codeburst.io/javascript-error-messages-debugging-d23f84f0ae7c](https://codeburst.io/javascript-error-messages-debugging-d23f84f0ae7c)
