@@ -12,3 +12,4 @@ EJS Can be used to template a Node application. 
 - EJS uses something called Partials that look like <% and %> syntactically
 - To echo a single variable, use <% tagline %>
 
+Videos showed an intro to EJS, injecting values, doing if/else, for loop, and arrays. 
