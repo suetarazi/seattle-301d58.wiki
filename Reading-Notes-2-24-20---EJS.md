@@ -13,3 +13,14 @@ EJS Can be used to template a Node application. 
 - To echo a single variable, use <% tagline %>
 
 Videos showed an intro to EJS, injecting values, doing if/else, for loop, and arrays. 
+
+EJS Partials article: 
+https://medium.com/@henslejoseph/ejs-partials-f6f102cb7433
+- Reusable blocks of HTML can be put in a file and called in several other places
+- This is ideal for things that need to appear consistently on multiple pages, such as a nav or a footer
+- the ejs file will reside in /views/partials  ex. footer.ejs
+- then say <% - include ('partials/footer.ejs') %> to inject that bit of code
+- note the hyphen after the wonky duck 
+
+https://www.youtube.com/watch?v=3_xEEH4fTEk&t=0s&index=7&list=PL7sCSgsRZ-slYARh3YJIqPGZqtGVqZRGt
+- this short 3 minute video showed a demo of partials
